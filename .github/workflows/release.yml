@@ -1,0 +1,18 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag matching Cargo.toml, for example v0.1.0"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: tikloud/openstack-rust/.github/workflows/service-release.yml@276a1313a52df0857b8a126a8cb5184baefbe3c1
+    with:
+      tag: ${{ inputs.tag }}

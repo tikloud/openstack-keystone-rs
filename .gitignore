@@ -1,0 +1,4 @@
+/target
+/openapi-generator-tmp
+.DS_Store
+/.openstack-rust

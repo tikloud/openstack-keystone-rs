@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/identity",
+  "source_path": "openstack_types/data/identity/v3.14.yaml",
+  "versioned": true,
+  "sha256": "bb2014bf29746ef0798dee08e84b939e9715c886c08cdae146e2b8b689a3361e",
+  "spec_version": "3.14",
+  "title": "OpenStack Identity API"
+}
