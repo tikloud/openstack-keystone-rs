@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   update:
-    uses: tikloud/openstack-rust/.github/workflows/service-core-update.yml@0554f094a6f8bbd5e532d78af3881a97d4df9739
+    uses: tikloud/openstack-rust/.github/workflows/service-core-update.yml@647307c082ebb464e69e98fbd5608efb0bf86e64
     with:
-      toolkit-ref: 0554f094a6f8bbd5e532d78af3881a97d4df9739
+      toolkit-ref: 647307c082ebb464e69e98fbd5608efb0bf86e64
