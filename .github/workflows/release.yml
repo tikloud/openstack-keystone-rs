@@ -3,8 +3,8 @@ name: Release
 on:
   workflow_dispatch:
     inputs:
-      tag:
-        description: "Release tag matching Cargo.toml, for example v0.1.0"
+      version:
+        description: "OpenStack-aligned release version, for example 2026.2.0"
         required: true
         type: string
 
@@ -13,6 +13,6 @@ permissions:
 
 jobs:
   release:
-    uses: tikloud/openstack-rust/.github/workflows/service-release.yml@263a748285e890fd69b364804caf738ac1d26dc6
+    uses: tikloud/openstack-rust/.github/workflows/service-release.yml@2e83b74b07e390cc9da33d71b503a389cd10e248
     with:
-      tag: ${{ inputs.tag }}
+      version: ${{ inputs.version }}

@@ -1017,8 +1017,8 @@ checksum = "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
 
 [[package]]
 name = "openstack-core"
-version = "0.1.0"
-source = "git+https://github.com/tikloud/openstack-rust?tag=v0.1.0#276a1313a52df0857b8a126a8cb5184baefbe3c1"
+version = "2026.2.0"
+source = "git+https://github.com/tikloud/openstack-rust?tag=v2026.2.0#2e83b74b07e390cc9da33d71b503a389cd10e248"
 dependencies = [
  "async-trait",
  "chrono",
@@ -1032,7 +1032,7 @@ dependencies = [
 
 [[package]]
 name = "openstack-keystone"
-version = "0.1.0"
+version = "2026.2.0"
 dependencies = [
  "async-trait",
  "chrono",
