@@ -1,6 +1,6 @@
 [package]
 name = "openstack-keystone"
-version = "2026.2.0"
+version = "30.0.0"
 edition = "2021"
 license = "Apache-2.0"
 description = "Rust client for the OpenStack Identity (Keystone) API"
@@ -11,6 +11,7 @@ categories = ["api-bindings"]
 
 [package.metadata.openstack]
 release = "2026.2"
+upstream_version = "30.0.0"
 
 [dependencies]
 openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v2026.2.0" }

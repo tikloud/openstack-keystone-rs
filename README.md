@@ -13,13 +13,13 @@ This repository combines:
 
 ## Dependency
 
-This release targets OpenStack **2026.2 (Hibiscus)**: crate version `2026.2.0`, tag `v2026.2.0`.
+This release targets OpenStack **2026.2 (Hibiscus)** and mirrors the upstream **keystone** service version `30.0.0`: crate version `30.0.0`, tag `v30.0.0`.
 
 Distributed through GitHub tags, not crates.io:
 
 ```toml
 [dependencies]
-openstack-keystone = { git = "https://github.com/tikloud/openstack-keystone-rs", tag = "v2026.2.0" }
+openstack-keystone = { git = "https://github.com/tikloud/openstack-keystone-rs", tag = "v30.0.0" }
 openstack-core = { git = "https://github.com/tikloud/openstack-rust", tag = "v2026.2.0" }
 ```
 

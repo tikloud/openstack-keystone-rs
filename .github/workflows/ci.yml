@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   ci:
-    uses: tikloud/openstack-rust/.github/workflows/service-ci.yml@2e83b74b07e390cc9da33d71b503a389cd10e248
+    uses: tikloud/openstack-rust/.github/workflows/service-ci.yml@dd4c8a21f8228889d079133a53ddaddc878bdf53
     with:
-      toolkit-ref: 2e83b74b07e390cc9da33d71b503a389cd10e248
+      toolkit-ref: dd4c8a21f8228889d079133a53ddaddc878bdf53
       service: keystone

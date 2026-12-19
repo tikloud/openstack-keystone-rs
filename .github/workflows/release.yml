@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "OpenStack-aligned release version, for example 2026.2.0"
+        description: "Upstream OpenStack service version, for example 34.1.0"
         required: true
         type: string
 
@@ -13,6 +13,6 @@ permissions:
 
 jobs:
   release:
-    uses: tikloud/openstack-rust/.github/workflows/service-release.yml@2e83b74b07e390cc9da33d71b503a389cd10e248
+    uses: tikloud/openstack-rust/.github/workflows/service-release.yml@dd4c8a21f8228889d079133a53ddaddc878bdf53
     with:
       version: ${{ inputs.version }}
